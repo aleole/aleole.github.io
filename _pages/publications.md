@@ -7,9 +7,9 @@ author_profile: true
 
 {% include base_path %}
 
-I am a co-author of **31** peer-reviewed scientific articles and the leading author of **8** of them.
-Total citations: **1491**. Citations for first-authored articles: **436**. H-index: **~18**
-*(Based on SAO/NASA ADS as of June. 23, 2026)*
+I am a co-author of **33** peer-reviewed scientific articles and the leading author of **8** of them.
+Total citations: **1765**. Citations for first-authored articles: **527**. H-index: **~21**
+*(Based on SAO/NASA ADS as of December. 21, 2026)*
 
 **ADS Library**: [ADS Public Library](https://ui.adsabs.harvard.edu/public-libraries/U0LMup96RQe2hPXDjU3Mcw)
 **ORCID**: [0000-0002-6105-6492](https://orcid.org/0000-0002-6105-6492)
