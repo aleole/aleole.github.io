@@ -18,7 +18,7 @@ Total citations: **1765**. Citations for first-authored articles: **527**. H-ind
 
 ## First- and Second-authored Papers
 
-1. **Olejak A.**, Klencki J., Vigna-Gomez A., de Mink S.~E., et al., (202)
+1. **Olejak A.**, Klencki J., Vigna-Gomez A., de Mink S.~E., et al., (2026)
    *Non-conservative Mass Transfer as a Formation Channel for Gaia Black Hole Systems*
    [ApJ 1006 13](https://iopscience.iop.org/article/10.3847/1538-4357/ae8097)
    
