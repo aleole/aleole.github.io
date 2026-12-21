@@ -101,6 +101,40 @@ Total citations: **1491**. Citations for first-authored articles: **436**. H-ind
 
 ---
 
-## Submitted and preprints
+## Submitted Manuscripts and Preprints
 
-1. [Belczynski et al. 2018](https://doi.org/10.48550/arXiv.1812.10065)
+1. **Olejak A.**, Wyrzykowski Ł., Pucek A. (2026)
+   *Do black holes in binaries and in isolation differ in mass?
+   Probing core collapse with Gaia DR4 and microlensing*
+   [arXiv:2612.11908](https://arxiv.org/abs/2612.11908)
+
+2. Antonini F., **Olejak A.**, Romero-Shaw I., Mould M. (2026)
+   *Dynamical pairing in gravitational wave populations*
+   [arXiv:2610.09834](https://arxiv.org/abs/2610.09834)
+
+3. Stegmann J., **Olejak A.** (2026)
+   *Mass and spin properties of black-hole mergers reveal
+   formation in triples*
+   [arXiv:2609.30378](https://arxiv.org/abs/2609.30378)
+
+4. Sandomirsky A., Sari R., **Olejak A.**, de Mink S. E. (2026)
+   *Evolution of Main Sequence Stars Transferring Mass
+   to a Supermassive Black Hole*
+   [arXiv:2609.09447](https://arxiv.org/abs/2609.09447)
+
+5. Flanagan E., Stegmann J., Romero-Shaw I., Callister T.,
+   **Olejak A.**, Antonini F. (2026)
+   *Distinct spin properties and astrophysical origin of
+   low mass binary black holes in gravitational wave data*
+   Accepted for publication in ApJL.
+   [arXiv:2607.00565](https://arxiv.org/abs/2607.00565)
+
+6. **Olejak A.**, Stegmann J. (2026)
+   *Binary Evolution Can Mimic the Pair-Instability Mass
+   Gap in Black Hole Mergers*
+   [arXiv:2604.18676](https://arxiv.org/abs/2604.18676)
+
+
+7. Belczynski K., Bulik T., **Olejak A.**, et al. (2018)
+   *Binary neutron star formation and the origin of GW170817*
+   [arXiv:1812.10065](https://arxiv.org/abs/1812.10065)
